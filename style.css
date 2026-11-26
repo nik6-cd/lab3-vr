@@ -1,0 +1,108 @@
+/* СтудГід UA - стилі */
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #222222;
+  margin: 0;
+}
+
+a {
+  color: #0057b8;
+}
+
+h1,
+h2 {
+  color: #003d82;
+}
+
+/* Шапка і меню */
+header {
+  background-color: #0057b8;
+  padding: 10px 20px;
+}
+
+.logo {
+  display: block;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+nav a {
+  color: #ffffff;
+  margin-right: 15px;
+}
+
+nav a.active {
+  color: #ffd500;
+  font-weight: bold;
+}
+
+/* Основний вміст */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+aside {
+  background-color: #f2f2f2;
+  padding: 5px 15px;
+  margin-top: 20px;
+}
+
+/* Таблиця */
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #999999;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #e6eefa;
+}
+
+/* Чек-ліст */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Підвал */
+footer {
+  background-color: #222222;
+  color: #ffffff;
+  padding: 10px 20px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+footer a {
+  color: #ffd500;
+}
+
+/* Адаптивність: на широких екранах основний вміст і бічна колонка поруч */
+@media (min-width: 700px) {
+  .container {
+    display: flex;
+    gap: 30px;
+  }
+
+  main {
+    flex: 3;
+  }
+
+  aside {
+    flex: 1;
+    margin-top: 20px;
+    align-self: flex-start;
+  }
+}
